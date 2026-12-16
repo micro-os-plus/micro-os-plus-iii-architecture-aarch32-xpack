@@ -1,5 +1,5 @@
 {
-  "name": "@micro-os-plus/micro-os-plus-iii-aarch32",
+  "name": "@micro-os-plus/micro-os-plus-iii-architecture-aarch32",
   "version": "0.1.0",
   "description": "A source code library with µOS++ AArch32 port",
   "main": "",
@@ -14,11 +14,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch32.git"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch32-xpack.git"
   },
-  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch32",
+  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch32-xpack",
   "bugs": {
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-aarch32/issues"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-aarch32-xpack/issues"
   },
   "keywords": [
     "xpack",
