@@ -1,7 +1,7 @@
 {
   "name": "@micro-os-plus/micro-os-plus-iii-architecture-aarch32",
   "version": "0.1.0",
-  "description": "A source code library with µOS++ AArch32 port",
+  "description": "A source code library with the µOS++ IIIe AArch32 architecture port",
   "main": "",
   "scripts": {
     "npm-install": "npm install",
